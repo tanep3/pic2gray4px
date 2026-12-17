@@ -7,8 +7,19 @@
 **▶ ブラウザ版： [https://tanep3.github.io/pic2gray4px/](https://tanep3.github.io/pic2gray4px/)**
 インストール不要で、写真を選ぶだけですぐ変換できます。スマホではホーム画面に追加するとアプリとして使えます。他のアプリから写真を「共有」で渡すこともできます。
 
-**▶ Muse で使う： [docs/muse.md](docs/muse.md)**
-Muse にチャットで写真を渡して頼むだけで、印刷用の白黒 PNG に変換してくれます。導入用のコピペ文は docs/muse.md にあります。
+## Muse で使う
+
+pic2gray4px は Muse 対応です。Muse にチャットで写真を渡して「印刷用に変換して」と頼むだけで、Muse が裏側でこの CLI を実行し、プリンタの印刷幅ぴったりの白黒 PNG を作ってくれます。変換した画像はそのまま Phomemo アプリへ渡して印刷できます。
+
+以下を Muse にコピペすると、導入から使い方の記憶まで済みます：
+
+```
+https://github.com/tanep3/pic2gray4px/blob/main/docs/muse.md
+に従って、pic2gray4px CLIをインストールしてください。
+導入が終わったら、docs/muse.md の使い方も読んで、今後「写真を印刷用に変換して」と頼まれたら、この CLI を使うことを覚えておいてください。
+```
+
+詳しい使い方と印刷までの流れは [docs/muse.md](docs/muse.md) にあります。
 
 ## 変換前と変換後
 
