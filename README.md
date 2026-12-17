@@ -7,6 +7,9 @@
 **▶ ブラウザ版： [https://tanep3.github.io/pic2gray4px/](https://tanep3.github.io/pic2gray4px/)**
 インストール不要で、写真を選ぶだけですぐ変換できます。スマホではホーム画面に追加するとアプリとして使えます。他のアプリから写真を「共有」で渡すこともできます。
 
+**▶ Muse で使う： [docs/muse.md](docs/muse.md)**
+Muse にチャットで写真を渡して頼むだけで、印刷用の白黒 PNG に変換してくれます。導入用のコピペ文は docs/muse.md にあります。
+
 ## 変換前と変換後
 
 | 変換前（カラー） | 変換後（1-bit グレースケール PNG） |
